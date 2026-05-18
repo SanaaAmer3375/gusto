@@ -5,9 +5,9 @@
   "pill": "✦ Fresh · Modern · Delicious",
   "chips": ["🍽 40+ Dishes", "⭐ 4.9 Rating", "🕙 Open Daily"],
   "heroImages": [
-    "/public/images/1.png",
-    "/public/images/2.png",
-    "/public/images/3.png"
+    "./images/1.png",
+    "./images/2.png",
+    "./images/3.png"
   ],
   "featuredIds": [3, 7, 12, 5],
   "stats": [
