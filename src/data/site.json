@@ -1,0 +1,36 @@
+{
+  "name": "GUSTO",
+  "tagline": "A Taste Worth Remembering",
+  "sub": "Hand-crafted dishes made from the finest ingredients  where every bite tells a story.",
+  "pill": "✦ Fresh · Modern · Delicious",
+  "chips": ["🍽 40+ Dishes", "⭐ 4.9 Rating", "🕙 Open Daily"],
+  "heroImages": [
+    "/public/images/1.png",
+    "/public/images/2.png",
+    "/public/images/3.png"
+  ],
+  "featuredIds": [3, 7, 12, 5],
+  "stats": [
+    { "target": 40, "suffix": "+", "label": "Menu Items" },
+    { "target": 12, "suffix": "",  "label": "Years of Craft" },
+    { "target": 100,"suffix": "%", "label": "Fresh Daily" },
+    { "target": 4,  "suffix": ".9★","label": "Avg Rating" }
+  ],
+  "about": {
+    "eyebrow": "Our Philosophy",
+    "title": "About Gusto",
+    "body": "We believe great food starts with great ingredients. Gusto was born from a love of fresh produce, bold flavours, and warm hospitality. Every dish on our menu tells a story — come be part of it."
+  },
+  "contact": {
+    "address": "22 El-Teseen El-Janouby St., New Cairo",
+    "phone": "+20 109 740 0400",
+    "hours": "Open daily 9 am – 11 pm"
+  },
+  "copyright": "© 2025 Gusto. All rights reserved.",
+  "categories": [
+    { "key": "all",      "label": "All",      "icon": "🍴" },
+    { "key": "food",     "label": "Food",     "icon": "🍽" },
+    { "key": "drinks",   "label": "Drinks",   "icon": "🥤" },
+    { "key": "desserts", "label": "Desserts", "icon": "🍰" }
+  ]
+}
