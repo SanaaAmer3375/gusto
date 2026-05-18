@@ -28,9 +28,9 @@
   },
   "copyright": "© 2025 Gusto. All rights reserved.",
   "categories": [
-    { "key": "all",      "label": "All",      "icon": "🍴" },
-    { "key": "food",     "label": "Food",     "icon": "🍽" },
-    { "key": "drinks",   "label": "Drinks",   "icon": "🥤" },
-    { "key": "desserts", "label": "Desserts", "icon": "🍰" }
+    { "key": "all",      "label": "All"},
+    { "key": "food",     "label": "Food"},
+    { "key": "drinks",   "label": "Drinks"},
+    { "key": "desserts", "label": "Desserts"}
   ]
 }

@@ -107,7 +107,6 @@ export default function HomePage({ onNavigate }) {
                   />
                   <div className="cat-overlay" />
                   <div className="cat-content">
-                    <div className="cat-icon">{c.icon}</div>
                     <div className="cat-name">{c.label}</div>
                     <button className="cat-cta">Explore →</button>
                   </div>

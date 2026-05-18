@@ -489,22 +489,34 @@
 /* ── Category Cards ── */
 .cat-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.2rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr)); 
+  gap: 1.5rem;
+  width: 100%;
 }
 .cat-card {
   position: relative;
-  border-radius: 20px;
   overflow: hidden;
+  border-radius: 12px;
   cursor: pointer;
-  aspect-ratio: 3/4;
-  background: #111;
+  height: 250px;
 }
 .cat-card img {
-  width: 100%; height: 100%;
-  object-fit: cover; display: block;
-  transition: transform 0.6s cubic-bezier(.4,0,.2,1), filter 0.6s ease;
-  filter: brightness(0.78);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .cat-grid {
+    grid-template-columns: repeat(1, minmax(0, 1fr)); 
+    gap: 1rem;
+    padding: 0 1rem;
+  }
+
+  .cat-card {
+    height: 200px;
+  }
 }
 .cat-card:hover img {
   transform: scale(1.08);
